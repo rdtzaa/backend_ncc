@@ -1,0 +1,14 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "DB_HOST": "ncc-ditz-db.postgres.database.azure.com",
+    "DB_USER": "rdtzaaa",
+    "DB_PASSWORD": "Tegalrejo362",
+    "DB_NAME": "user_data",
+    "DB_PORT": "5432",
+    "AZURE_STORAGE_CONNECTION_STRING": "DefaultEndpointsProtocol=https;AccountName=nccfpditz8ba8;AccountKey=Zc+wraJvqcfPZFBJ2OECdI4r6lZuOfR1QAXg9Vwsq/H7oFOrY+e/rcS/199TVwxFn/XyWdNRg171+AStNPHLzw==;EndpointSuffix=core.windows.net",
+    "BLOB_CONTAINER_NAME": "gambar-user"
+  }
+}
